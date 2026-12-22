@@ -1,0 +1,14 @@
+# OS/Editor
+.DS_Store
+.vscode/
+*.swp
+
+# Secrets / local artifacts
+*.pem
+*.key
+*.env
+*.ssh
+data.bin
+data.txt
+*.log
+
